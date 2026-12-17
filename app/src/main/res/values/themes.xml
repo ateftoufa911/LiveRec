@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.LiveRec" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/rec_red</item>
+        <item name="colorPrimaryDark">@color/primary</item>
+        <item name="colorSecondary">@color/rec_red</item>
+        <item name="android:windowBackground">@color/bg_surface</item>
+    </style>
+</resources>

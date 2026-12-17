@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LiveRec</string>
+    <string name="url_hint">URL du live stream (.m3u8, RTMP, YouTube, Twitch, TikTok…)</string>
+    <string name="btn_paste">Coller</string>
+    <string name="btn_update_engine">MàJ yt-dlp</string>
+    <string name="btn_rec">● REC — Enregistrer</string>
+    <string name="btn_stop">■ STOP — Arrêter</string>
+    <string name="status_ready">Prêt. Collez l\'URL d\'un live stream et appuyez sur REC.</string>
+    <string name="empty_recordings">Aucun enregistrement terminé dans cette session.</string>
+</resources>
